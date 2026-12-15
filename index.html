@@ -102,6 +102,18 @@
                     </div>
 
                     <div class="contact-item">
+                        <h3>Електронна пошта</h3>
+                        <p>Напишіть нам або скопіюйте адресу</p>
+                        <div class="email-copy-row">
+                            <span class="email-address">lybovgutsal@ukr.net</span>
+                            <button type="button" class="email-copy-button" onclick="copyEmailAddress()" aria-label="Скопіювати адресу електронної пошти">
+                                <i class="fa-regular fa-copy" aria-hidden="true"></i> Копіювати
+                            </button>
+                        </div>
+                        <span class="copy-message" id="emailCopyMessage" aria-live="polite"></span>
+                    </div>
+
+                    <div class="contact-item">
                         <h3>Адреса</h3>
                         <p>Відвідайте наш офіс</p>
                         <span id="address-text">м. Новояворівськ, вул. Степана Бандери, №1-A, приміщення 158</span>
@@ -118,18 +130,21 @@
                     <h3>Як зв'язатися?</h3>
                     <p>Оберіть зручний для вас спосіб зв'язку:</p>
                     <div class="contact-options">
-                        <a href="https://t.me/Notarial_contor" class="contact-option" target="_blank">
+                        <a href="https://t.me/Notarial_contor" class="contact-option" target="_blank" rel="noopener noreferrer">
                             <span><i class="fa-brands fa-telegram"></i> Написати в Telegram</span>
                         </a>
-                        <a href="viber://chat?number=+380684312014" class="contact-option" target="_blank">
+                        <a href="viber://chat?number=%2B380684312014" class="contact-option" aria-label="Відкрити чат у Viber">
                             <span><i class="fa-brands fa-viber"></i> Написати в Viber</span>
                         </a>
-                        <a href="https://wa.me/380684312014" class="contact-option" target="_blank">
+                        <a href="https://wa.me/380684312014" class="contact-option" target="_blank" rel="noopener noreferrer">
                             <span><i class="fa-brands fa-whatsapp"></i> Написати в WhatsApp</span>
                         </a>
-                        <a href="https://www.instagram.com/direct/?u=gutsaloksana" class="contact-option" target="_blank">
+                        <a href="https://www.instagram.com/direct/t/gutsaloksana" class="contact-option" target="_blank" rel="noopener noreferrer">
                             <span><i class="fa-brands fa-instagram"></i> Написати в Instagram</span>
                         </a>
+                        <button id="openGmailBtn" class="contact-option gmail-contact-option" type="button">
+                            <span><i class="fa-solid fa-envelope"></i> Написати в Gmail</span>
+                        </button>
                     </div>
                 </div>
             </div>
@@ -175,10 +190,11 @@
                     <ul>
                         <li class="phone-item">
                             <span class="footer-phone" onclick="copyPhoneNumber()" title="Копіювати номер">+380684312014</span>
-                        <li><a href="https://t.me/Notarial_contor" target="_blank"><i class="fa-brands fa-telegram"></i> Telegram</a></li>
-                        <li><a href="viber://chat?number=+380684312014"><i class="fa-brands fa-viber"></i> Viber</a></li>
-                        <li><a href="https://wa.me/380684312014" target="_blank"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></li>
-                        <li><a href="https://www.instagram.com/direct/t/gutsaloksana" target="_blank"><i class="fa-brands fa-instagram"></i> Instagram</a></li>
+                        </li>
+                        <li><a href="https://t.me/Notarial_contor" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-telegram"></i> Telegram</a></li>
+                        <li><a href="viber://chat?number=%2B380684312014" aria-label="Відкрити чат у Viber"><i class="fa-brands fa-viber"></i> Viber</a></li>
+                        <li><a href="https://wa.me/380684312014" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></li>
+                        <li><a href="https://www.instagram.com/direct/t/gutsaloksana" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i> Instagram</a></li>
                     </ul>
                 </div>
             </div>

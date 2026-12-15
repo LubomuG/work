@@ -367,6 +367,54 @@ h2 {
     margin-right: 5px;
 }
 
+.email-copy-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.email-address {
+    color: #3498db;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.email-copy-button {
+    flex: 0 0 auto;
+    padding: 7px 10px;
+    color: #2878b9;
+    background: #eaf4fc;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    font: inherit;
+    font-size: 0.9rem;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.email-copy-button:hover {
+    color: #fff;
+    background: #3498db;
+}
+
+body.dark-theme .email-address {
+    color: #8fcaff;
+}
+
+body.dark-theme .email-copy-button {
+    color: #b9ddf8;
+    background: #263b4a;
+}
+
+body.dark-theme .email-copy-button:hover {
+    color: #fff;
+    background: #2878b9;
+}
+
 .contact-simple {
     background: white;
     padding: 2rem;
@@ -403,6 +451,12 @@ h2 {
     text-align: center;
     transition: all 0.3s;
     border: 1px solid #e0e0e0;
+}
+
+.gmail-contact-option {
+    width: 100%;
+    font: inherit;
+    cursor: pointer;
 }
 
 .contact-option:hover {

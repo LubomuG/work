@@ -2,6 +2,22 @@ document.addEventListener('DOMContentLoaded', function() {
     updateContactInfo();
     loadAnnouncement();
 
+    const openGmailBtn = document.getElementById('openGmailBtn');
+    if (openGmailBtn) {
+        openGmailBtn.addEventListener('click', () => {
+            const recipient = 'lybovgutsal@ukr.net';
+            const subject = 'Запит із сайту';
+            const body = 'Вітаю! ';
+            const url =
+                'https://mail.google.com/mail/?view=cm&fs=1' +
+                `&to=${encodeURIComponent(recipient)}` +
+                `&su=${encodeURIComponent(subject)}` +
+                `&body=${encodeURIComponent(body)}`;
+
+            window.open(url, '_blank', 'noopener,noreferrer');
+        });
+    }
+
     const hamburger = document.querySelector(".hamburger");
     const navMenu = document.querySelector(".nav-menu");
 
@@ -60,6 +76,25 @@ function updateContactInfo() {
     if (phoneElem) phoneElem.textContent = phone;
     if (addressElem) addressElem.textContent = address;
     if (scheduleElem) scheduleElem.textContent = schedule;
+}
+
+function copyEmailAddress() {
+    const emailAddress = 'lybovgutsal@ukr.net';
+    const copyMessage = document.getElementById('emailCopyMessage');
+
+    navigator.clipboard.writeText(emailAddress).then(() => {
+        if (copyMessage) {
+            copyMessage.textContent = 'Адресу скопійовано!';
+            copyMessage.style.color = '#27ae60';
+            setTimeout(() => { copyMessage.textContent = ''; }, 3000);
+        }
+    }).catch(err => {
+        console.error('Помилка копіювання адреси', err);
+        if (copyMessage) {
+            copyMessage.textContent = 'Не вдалося скопіювати адресу';
+            copyMessage.style.color = '#c0392b';
+        }
+    });
 }
 
 function copyPhoneNumber() {
@@ -135,6 +170,7 @@ function loadAnnouncement() {
 
 window.scrollToSection = scrollToSection;
 window.copyPhoneNumber = copyPhoneNumber;
+window.copyEmailAddress = copyEmailAddress;
 
 document.addEventListener('click', function(event) {
     const navMenu = document.querySelector(".nav-menu");

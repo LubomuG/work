@@ -5,7 +5,7 @@
 body.dark-theme .ann-big { color: #ff6b5e; }
 .banner-pulse .announcement-banner.visible { animation: announcementSlideDown .5s forwards, bannerPulse 2s ease-in-out .6s infinite; }
 .banner-blink .announcement-banner.visible { animation: announcementSlideDown .5s forwards, bannerBlink 1s ease-in-out .6s infinite; }
-@keyframes bannerPulse { 0%,100% { box-shadow: 0 0 0 0 rgba(201,162,39,.6); } 50% { box-shadow: 0 0 0 12px rgba(201,162,39,0); } }
+@keyframes bannerPulse { 0%,100% { box-shadow: 0 0 0 0 rgba(214,48,49,.6); } 50% { box-shadow: 0 0 0 12px rgba(214,48,49,0); } }
 @keyframes bannerBlink { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
 @keyframes bell { 0%,50%,100% { transform: rotate(0); } 5%,15%,25% { transform: rotate(18deg); } 10%,20%,30% { transform: rotate(-18deg); } }
 
@@ -72,3 +72,11 @@ h2::after { content: ""; display: block; width: 70px; height: 4px; margin: 10px 
 
 /* ===== animations = false ===== */
 .anim-off *, .anim-off *::before, .anim-off *::after { animation: none !important; transition: none !important; }
+
+/* ===== Червоне оголошення ===== */
+.announcement-banner { background-color: #fdeaea; border-color: #d63031; border-left-color: #b71c1c; color: #5a1414; }
+.announcement-label { color: #b71c1c; }
+.announcement-banner p { color: #5a1414; }
+body.dark-theme .announcement-banner { background-color: #3d1a1a; border-color: #a32626; border-left-color: #e74c3c; color: #ffd6d6; }
+body.dark-theme .announcement-label { color: #ff7a6e; }
+body.dark-theme .announcement-banner p { color: #ffd6d6; }

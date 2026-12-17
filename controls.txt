@@ -1,0 +1,28 @@
+#Оголошення 
+announcement = true            # true / false
+banner_animation = pulse       # pulse/ blink / none
+
+#Тема
+theme = none                   # none/ newyear / christmas / easter
+theme_greeting = true          # true / false
+greeting_text =                # кастомний текст для привітання
+garland = true                 # true / false
+theme_particles = true         # true / false
+
+#Сніг 
+snow = true                    # true / false
+snow_amount = 60
+
+#Анімації
+animations = true              # true / false
+respect_reduced_motion = true  # true / false
+scroll_reveal = true           # true / false
+hero_animation = true          # true / false
+card_effects = true            # true / false
+button_effects = true          # true / false
+nav_effects = true             # true / false
+
+
+
+
+theme_toggle_button = true     # true / false

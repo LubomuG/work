@@ -3,7 +3,7 @@ announcement = true            # true / false
 banner_animation = pulse       # pulse/ blink / none
 
 #Тема
-theme = none                   # none/ newyear / christmas / easter
+theme = christmas                   # none/ newyear / christmas / easter
 theme_greeting = true          # true / false
 greeting_text =                # кастомний текст для привітання
 garland = true                 # true / false
